@@ -1,0 +1,9 @@
+project: savantenvs/moveit
+target: fuzz_trajectory_msg
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_trajectory_msg/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_trajectory_msg
+    libfuzzer: true
+    timeout: 10
